@@ -1,0 +1,36 @@
+# Secrets (NEVER commit)
+include/secrets.h
+*.pem
+ota_signing_key*
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+sdkconfig.*
+managed_components/
+dependencies.lock
+
+# Release / build output
+dist/
+build/
+host_tests/build/
+*.bin
+!models/srmodels.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors / OS
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Recordings and logs from the board
+recordings/
+logs/
+*.wav

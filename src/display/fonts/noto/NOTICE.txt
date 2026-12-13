@@ -1,0 +1,7 @@
+LangExt15 / LangExt18 (Latin-1, Latin Extended-A, pinyin tone letters, Vietnamese, Cyrillic) are bitmaps
+rendered from Noto Sans Bold, version 1.04, by tools/gen_lang_fonts.py.
+
+Noto Sans
+Copyright 2012 Google Inc. All Rights Reserved.
+Licensed under the Apache License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0
